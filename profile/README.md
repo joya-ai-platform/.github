@@ -20,7 +20,7 @@ She welcomes visitors, answers their questions and sends them to the right perso
 
 ## What Joya does
 
-| | |
+| She | How |
 |---|---|
 | **Greets every visitor** | She sees someone walk up, says hello and asks how she can help. |
 | **Answers in their language** | Bangla or English, by voice or on the screen. She answers from your organisation's own knowledge. |
@@ -31,11 +31,7 @@ She welcomes visitors, answers their questions and sends them to the right perso
 
 ## From hello to the right answer
 
-```
-  Visitor walks up  ->  Joya greets them  ->  They ask  ->  She understands  ->  A clear answer
-                                                                 |
-                                         host told, meeting booked, or place in the queue
-```
+**Visitor walks up** → **Joya greets them** → **They ask** → **She understands** → **A clear answer**: the host is told, a meeting is booked, or they get a place in the queue.
 
 ## The Joya family
 
